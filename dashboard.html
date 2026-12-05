@@ -152,10 +152,13 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-    }
     .lesson-card.done {
-      border-color: var(--accent);
-      background: #ffffff;
+      border-color: var(--berry);
+      background: #fdf2f8;
+    }
+    .lesson-card.done .lesson-status {
+      color: var(--danger);
+      font-weight: 700;
     }
     .lesson-title { font-weight: 800; font-size: 15px; color: var(--text); }
     .lesson-status { font-size: 12px; color: var(--text-muted); font-weight: 600; }
