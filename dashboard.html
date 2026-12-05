@@ -103,9 +103,9 @@
       border: 1.5px solid var(--border);
     }
     .badge.accent {
-      background: #fdf2f8;
+      background: #fae8ff;
       color: var(--danger);
-      border-color: #f5d0fe;
+      border-color: var(--berry);
     }
 
     /* Календарь активности */
@@ -127,13 +127,16 @@
     }
     .cal-cell.empty { background: transparent; border: none; cursor: default; }
     .cal-cell.active {
-      background: #ffffff;
-      border-color: var(--accent);
-      color: var(--text);
+      background: #fae8ff;
+      border-color: var(--berry);
+      color: var(--danger);
       font-weight: 800;
-      box-shadow: 0 4px 10px rgba(8, 145, 178, 0.14);
+      box-shadow: 0 4px 10px rgba(232, 121, 249, 0.22);
     }
-    .cal-cell .dot { width: 8px; height: 8px; background: var(--berry); border-radius: 50%; align-self: flex-end; }
+    .cal-cell.active span {
+      color: var(--danger);
+    }
+    .cal-cell .dot { width: 8px; height: 8px; background: var(--danger); border-radius: 50%; align-self: flex-end; }
 
     /* Сетка 50 уроков */
     .lessons-grid {
@@ -181,9 +184,9 @@
     }
     .btn-goto-lesson:hover { background: var(--accent); color: #ffffff; }
     .btn-force-done {
-      background: #fdf2f8;
+      background: #fae8ff;
       color: var(--danger);
-      border: 1.5px solid #f5d0fe;
+      border: 1.5px solid var(--berry);
       border-radius: 8px;
       padding: 6px 9px;
       font-size: 12px;
@@ -237,7 +240,7 @@
   <div class="panel">
     <div class="panel-header">
       <h2>Дни активности (<span id="currentMonthYear"></span>)</h2>
-      <span style="font-size: 12px; font-weight: 700; color: var(--accent);">● — день занятий</span>
+      <span style="font-size: 12px; font-weight: 700; color: var(--danger);">● — день занятий</span>
     </div>
     <div class="cal-grid" id="calendarDays">
       <div class="cal-day-head">Пн</div><div class="cal-day-head">Вт</div><div class="cal-day-head">Ср</div>
